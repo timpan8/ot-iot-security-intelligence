@@ -5,8 +5,7 @@
 name: Data update (NVD/KEV/EPSS)
 
 on:
-  schedule:
-    - cron: '17 5 * * 1' # måndagar 05:17 UTC
+  # Schemalagd körning avstängd; manuell körning via workflow_dispatch är kvar.
   workflow_dispatch:
     inputs:
       only:
